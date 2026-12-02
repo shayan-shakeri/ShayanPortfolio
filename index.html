@@ -1,153 +1,169 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Shayan Shakeri · Full-stack Developer &amp; Software Builder</title>
-    <meta
-      name="description"
-      content="Shayan Shakeri is a full-stack developer and independent software builder focused on Kotlin, Compose Multiplatform, backend systems, and thoughtful digital products."
-    />
-    <meta name="author" content="Shayan Shakeri" />
-    <meta name="theme-color" content="#120c13" />
-    <meta property="og:title" content="Shayan Shakeri · Software Builder" />
-    <meta property="og:description" content="Engineering ideas into enduring software." />
-    <meta property="og:type" content="website" />
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='80' font-family='Georgia,serif' fill='%23877095'%3ES%3C/text%3E%3C/svg%3E" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Inter:wght@400;500&family=DM+Mono:wght@400&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="css/main.css" />
-    <script type="module" src="js/main.js"></script>
-  </head>
-  <body>
-    <a class="visually-hidden" href="#main">Skip to content</a>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shayan Shakeri · Full-stack Developer &amp; Software Builder</title>
+  <meta
+          name="description"
+          content="Shayan Shakeri is a full-stack developer and independent software builder focused on Kotlin, Compose Multiplatform, backend systems, and thoughtful digital products."
+  />
+  <meta name="author" content="Shayan Shakeri" />
+  <meta name="theme-color" content="#120c13" />
+  <meta property="og:title" content="Shayan Shakeri · Software Builder" />
+  <meta property="og:description" content="Engineering ideas into enduring software." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='80' font-family='Georgia,serif' fill='%23877095'%3ES%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+          href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Inter:wght@400;500&family=DM+Mono:wght@400&family=Vazirmatn:wght@400;500&display=swap"
+          rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/main.css" />
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+<a class="visually-hidden" href="#main" data-i18n="skip">Skip to content</a>
 
-    <header class="site-header">
-      <div class="container site-header__inner">
-        <a class="monogram" href="#top" aria-label="Shayan Shakeri, back to top">
-          <span class="monogram__mark" data-config="monogram">SS</span>
-          <span class="monogram__name" data-config="name">Shayan Shakeri</span>
-        </a>
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="monogram" href="#top" aria-label="Shayan Shakeri">
+      <span class="monogram__mark" data-config="monogram">SS</span>
+      <span class="monogram__name" data-content="brand-name">Shayan Shakeri</span>
+    </a>
 
-        <nav aria-label="Primary">
-          <ul class="nav-list" data-content="nav-links"></ul>
-        </nav>
+    <nav data-i18n-aria="primaryNav" aria-label="Primary">
+      <ul class="nav-list" data-content="nav-links"></ul>
+    </nav>
 
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
-          <span class="nav-toggle__bar"></span>
-          <span class="nav-toggle__bar"></span>
-        </button>
-      </div>
-    </header>
+    <div class="site-header__actions">
+      <button class="lang-toggle" type="button" role="switch" aria-checked="false" aria-label="Switch language">
+        <span>EN</span>
+        <span class="lang-toggle__track" aria-hidden="true"><span class="lang-toggle__knob"></span></span>
+        <span>FA</span>
+      </button>
 
-    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
-      <nav aria-label="Mobile">
-        <ul data-content="mobile-nav-links"></ul>
-      </nav>
+      <button
+              class="nav-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="mobile-menu"
+              aria-label="Open menu"
+              data-label-open="Open menu"
+              data-label-close="Close menu"
+      >
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
     </div>
+  </div>
+</header>
 
-    <main id="main">
-      <section class="hero" id="top" aria-labelledby="hero-heading">
-        <span class="hero__monogram" aria-hidden="true">SS</span>
-        <div class="container hero__content">
-          <p class="eyebrow hero__label" data-content="hero-label"></p>
-          <h1 class="hero__headline" id="hero-heading" data-content="hero-headline"></h1>
-          <p class="lead hero__description" data-content="hero-description"></p>
-          <div class="hero__actions">
-            <a class="button button--solid" href="#projects">Explore my work</a>
-            <a class="button" href="#contact">Contact</a>
-          </div>
-          <dl class="hero__meta" data-content="hero-meta"></dl>
-        </div>
-      </section>
+<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+  <nav data-i18n-aria="mobileNav" aria-label="Mobile">
+    <ul data-content="mobile-nav-links"></ul>
+  </nav>
+</div>
 
-      <section class="section" id="about" aria-labelledby="about-heading">
-        <div class="container grid-asym">
-          <header class="section-header">
-            <span class="section-index">01 · About</span>
-          </header>
-          <div>
-            <h2 id="about-heading" data-reveal data-content="about-title"></h2>
-            <div class="about__paragraphs" data-reveal data-content="about-paragraphs"></div>
-            <ul class="about__highlights" data-reveal data-content="about-highlights"></ul>
-            <div class="about__interests" data-reveal>
-              <p class="eyebrow">Outside development</p>
-              <p class="about__interests-list" data-content="about-interests"></p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section--alt" id="expertise" aria-labelledby="expertise-heading">
-        <div class="container grid-asym">
-          <header class="section-header">
-            <span class="section-index">02 · Expertise</span>
-          </header>
-          <div>
-            <h2 id="expertise-heading" data-reveal>Tools of the trade.</h2>
-            <div class="expertise-grid" data-reveal data-content="expertise-grid"></div>
-            <p class="expertise-note" data-reveal>Listed technologies reflect areas I work in. Depth varies by area.</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="projects" aria-labelledby="projects-heading">
-        <div class="container grid-asym">
-          <header class="section-header">
-            <span class="section-index">03 · Selected Projects</span>
-          </header>
-          <div>
-            <h2 id="projects-heading" data-reveal>Selected work.</h2>
-            <div data-reveal data-content="projects-list"></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section--alt" id="philosophy" aria-labelledby="philosophy-heading">
-        <div class="container grid-asym">
-          <header class="section-header">
-            <span class="section-index">04 · Philosophy</span>
-          </header>
-          <div>
-            <h2 class="visually-hidden" id="philosophy-heading">Development philosophy</h2>
-            <p class="philosophy__quote" data-reveal data-content="philosophy-quote"></p>
-            <div class="principles-grid" data-reveal data-content="principles-grid"></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="contact" aria-labelledby="contact-heading">
-        <div class="container grid-asym">
-          <header class="section-header">
-            <span class="section-index">05 · Contact</span>
-          </header>
-          <div>
-            <h2 class="contact__headline" id="contact-heading" data-reveal>Let's build something meaningful.</h2>
-            <nav aria-label="Contact links">
-              <div class="contact-links" data-reveal data-content="contact-links"></div>
-            </nav>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="container site-footer__inner">
-        <p class="monogram">
-          <span class="monogram__name" data-config="name">Shayan Shakeri</span>
-        </p>
-        <nav aria-label="Footer">
-          <ul class="footer-links" data-content="footer-links"></ul>
-        </nav>
-        <p class="mono">
-          © <span data-content="copyright-year"></span> <span data-config="copyright-holder">Shayan Shakeri</span>
-          · <a href="#top" data-action="back-to-top">Back to top</a>
-        </p>
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-heading">
+    <span class="hero__monogram" aria-hidden="true">SS</span>
+    <div class="container hero__content">
+      <p class="eyebrow hero__label" data-content="hero-label"></p>
+      <h1 class="hero__headline" id="hero-heading" data-content="hero-headline"></h1>
+      <p class="lead hero__description" data-content="hero-description"></p>
+      <div class="hero__actions">
+        <a class="button button--solid" href="#projects" data-i18n="explore">Explore my work</a>
+        <a class="button" href="#contact" data-i18n="contactButton">Contact</a>
       </div>
-    </footer>
-  </body>
+      <dl class="hero__meta" data-content="hero-meta"></dl>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="about-heading">
+    <div class="container grid-asym">
+      <header class="section-header">
+        <span class="section-index" data-i18n="sectionAbout">01 · About</span>
+      </header>
+      <div>
+        <h2 id="about-heading" data-reveal data-content="about-title"></h2>
+        <div class="about__paragraphs" data-reveal data-content="about-paragraphs"></div>
+        <ul class="about__highlights" data-reveal data-content="about-highlights"></ul>
+        <div class="about__interests" data-reveal>
+          <p class="eyebrow" data-i18n="outside">Outside development</p>
+          <p class="about__interests-list" data-content="about-interests"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="expertise" aria-labelledby="expertise-heading">
+    <div class="container grid-asym">
+      <header class="section-header">
+        <span class="section-index" data-i18n="sectionExpertise">02 · Expertise</span>
+      </header>
+      <div>
+        <h2 id="expertise-heading" data-reveal data-i18n="expertiseTitle">Tools of the trade.</h2>
+        <div class="expertise-grid" data-reveal data-content="expertise-grid"></div>
+        <p class="expertise-note" data-reveal data-i18n="expertiseNote">Listed technologies reflect areas I work in. Depth varies by area.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="projects" aria-labelledby="projects-heading">
+    <div class="container grid-asym">
+      <header class="section-header">
+        <span class="section-index" data-i18n="sectionProjects">03 · Selected Projects</span>
+      </header>
+      <div>
+        <h2 id="projects-heading" data-reveal data-i18n="projectsTitle">Selected work.</h2>
+        <div data-reveal data-content="projects-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="philosophy" aria-labelledby="philosophy-heading">
+    <div class="container grid-asym">
+      <header class="section-header">
+        <span class="section-index" data-i18n="sectionPhilosophy">04 · Philosophy</span>
+      </header>
+      <div>
+        <h2 class="visually-hidden" id="philosophy-heading" data-i18n="philosophyHidden">Development philosophy</h2>
+        <p class="philosophy__quote" data-reveal data-content="philosophy-quote"></p>
+        <div class="principles-grid" data-reveal data-content="principles-grid"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contact-heading">
+    <div class="container grid-asym">
+      <header class="section-header">
+        <span class="section-index" data-i18n="sectionContact">05 · Contact</span>
+      </header>
+      <div>
+        <h2 class="contact__headline" id="contact-heading" data-reveal data-i18n="contactTitle">Let's build something meaningful.</h2>
+        <nav aria-label="Contact links">
+          <div class="contact-links" data-reveal data-content="contact-links"></div>
+        </nav>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <p class="monogram">
+      <span class="monogram__name" data-config="name">Shayan Shakeri</span>
+    </p>
+    <nav data-i18n-aria="footerNav" aria-label="Footer">
+      <ul class="footer-links" data-content="footer-links"></ul>
+    </nav>
+    <p class="mono">
+      © <span data-content="copyright-year"></span> <span data-config="copyright-holder">Shayan Shakeri</span>
+      · <a href="#top" data-i18n="backToTop">Back to top</a>
+    </p>
+  </div>
+</footer>
+</body>
 </html>

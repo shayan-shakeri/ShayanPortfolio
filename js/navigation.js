@@ -1,6 +1,4 @@
-/**
- * Header behaviour: background on scroll, mobile menu, active-section indicator.
- */
+
 export function initNavigation() {
   setupScrolledState(document.querySelector(".site-header"));
   setupMobileMenu(document.querySelector(".nav-toggle"), document.querySelector(".mobile-menu"));
@@ -19,7 +17,7 @@ function setupMobileMenu(toggle, menu) {
 
   const setOpen = (open) => {
     toggle.setAttribute("aria-expanded", String(open));
-    toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    toggle.setAttribute("aria-label", open ? toggle.dataset.labelClose : toggle.dataset.labelOpen);
     menu.classList.toggle("is-open", open);
     menu.setAttribute("aria-hidden", String(!open));
     document.body.style.overflow = open ? "hidden" : "";

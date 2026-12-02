@@ -42,7 +42,7 @@ Append an object to `projects` in `data/content.js`:
   category: "Category",
   description: "One or two sentences.",
   technologies: ["Tech A", "Tech B"],
-  link: null, // or an external URL
+  link: "shayan-shakeri.me", 
 }
 ```
 

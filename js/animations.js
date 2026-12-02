@@ -1,7 +1,4 @@
-/**
- * Reveal animations: elements with [data-reveal] fade up once when they enter the viewport.
- * Under reduced motion or without IntersectionObserver, content is shown immediately.
- */
+
 export function initAnimations() {
   const nodes = document.querySelectorAll("[data-reveal]");
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;

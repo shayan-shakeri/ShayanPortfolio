@@ -1,6 +1,4 @@
-/**
- * Back-to-top via event delegation. Smooth scrolling is handled by CSS and disabled under reduced motion.
- */
+
 export function initInteractions() {
   document.addEventListener("click", (event) => {
     const topButton = event.target.closest("[data-action='back-to-top']");

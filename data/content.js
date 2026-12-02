@@ -1,105 +1,214 @@
 /**
- * Editable portfolio content.
- * Add a project by appending an object to `projects`.
+ * Editable portfolio content in English (en) and Persian (fa).
+ * Add a project to both `projects` arrays.
  */
 
-export const philosophyQuote =
-  "I enjoy turning complicated ideas into structured, reliable, and useful software. My focus is not simply writing code, but designing systems and products that solve real problems.";
+export const content = {
+  en: {
+    ui: {
+      skip: "Skip to content",
+      primaryNav: "Primary",
+      mobileNav: "Mobile",
+      footerNav: "Footer",
+      langSwitch: "Switch language",
+      openMenu: "Open menu",
+      closeMenu: "Close menu",
+      explore: "Explore my work",
+      contactButton: "Contact",
+      outside: "Outside development",
+      sectionAbout: "01 · About",
+      sectionExpertise: "02 · Expertise",
+      sectionProjects: "03 · Selected Projects",
+      sectionPhilosophy: "04 · Philosophy",
+      sectionContact: "05 · Contact",
+      expertiseTitle: "Tools of the trade.",
+      expertiseNote: "Listed technologies reflect areas I work in. Depth varies by area.",
+      projectsTitle: "Selected work.",
+      viewProject: "View project",
+      philosophyHidden: "Development philosophy",
+      contactTitle: "Let's build something meaningful.",
+      placeholderTitle: "Add this link in config/site-config.js",
+      backToTop: "Back to top",
+    },
+    nav: [
+      { id: "about", label: "About" },
+      { id: "expertise", label: "Expertise" },
+      { id: "projects", label: "Projects" },
+      { id: "philosophy", label: "Philosophy" },
+      { id: "contact", label: "Contact" },
+    ],
+    hero: {
+      brandName: "Shayan Shakeri",
+      label: "Independent Developer · Software Builder",
+      headline: "Engineering ideas into enduring software.",
+      description:
+          "I'm Shayan Shakeri, a full-stack developer focused on building thoughtful digital products, scalable systems, and software that makes complex workflows simpler.",
+      meta: [
+        { key: "Focus", value: "Mobile · Web · Backend" },
+        { key: "Practice", value: "Independent" },
+      ],
+    },
+    about: {
+      title: "Beyond the code.",
+      paragraphs: [
+        "Good software begins before the first line of code. I spend as much time shaping the problem as I do writing the solution, because the cleanest implementation of the wrong idea is still the wrong product.",
+        "My approach combines product thinking with engineering discipline. I design systems with clear boundaries, keep architecture as simple as the problem allows, and favor code that the next person can read and change with confidence.",
+        "I stay curious. Each project teaches me something about trade-offs, about users, and about the quiet cost of complexity, and I bring those lessons to the next one.",
+      ],
+      highlights: [
+        "Product thinking",
+        "Engineering discipline",
+        "System design",
+        "Clean architecture",
+        "Maintainability",
+        "Curiosity and continuous learning",
+      ],
+      interests: ["Aerospace", "Cooking", "Tennis", "Violin", "Chess", "Psychology", "Reading"],
+    },
+    expertise: [
+      { number: "I", title: "Application Development", items: ["Kotlin", "Kotlin Multiplatform", "Jetpack Compose", "Compose Multiplatform", "Mobile and desktop applications"] },
+      { number: "II", title: "Backend Engineering", items: ["Ktor", "Spring Boot", "Go", "REST APIs", "Authentication", "Background processing"] },
+      { number: "III", title: "Data & Infrastructure", items: ["PostgreSQL", "SQL", "Database architecture", "Linux", "Docker", "Git"] },
+      { number: "IV", title: "Web Development", items: ["HTML", "CSS", "JavaScript", "Responsive interfaces"] },
+    ],
+    projects: [
+      {
+        number: "01",
+        name: "Arvand",
+        category: "Cross-platform Enterprise Software",
+        description: "A multi-platform business application designed around structured workflows, shared application logic, and a service-oriented backend.",
+        technologies: ["Kotlin", "Compose Multiplatform", "Ktor", "PostgreSQL"],
+        link: null,
+      },
+      {
+        number: "02",
+        name: "MediaFlow",
+        category: "SaaS / Telegram Mini App",
+        description: "A subscription-oriented media workflow product with a lightweight client experience and queue-based backend processing.",
+        technologies: ["Ktor", "Go", "PostgreSQL", "Background Workers"],
+        link: null,
+      },
+      {
+        number: "03",
+        name: "Enterprise Resource Planning",
+        category: "ERP / Business Software",
+        description: "Business software focused on messaging, announcements, billing workflows, permissions, and structured organizational data.",
+        technologies: ["Spring Boot", "PostgreSQL", "Kotlin", "SQL"],
+        link: null,
+      },
+    ],
+    philosophyQuote:
+        "I enjoy turning complicated ideas into structured, reliable, and useful software. My focus is not simply writing code, but designing systems and products that solve real problems.",
+    principles: [
+      { number: "01", title: "Clarity over cleverness.", body: "Code should explain itself. A clever solution that only its author understands is a liability." },
+      { number: "02", title: "Systems over shortcuts.", body: "Shortcuts feel fast until they multiply. I design for how a system will behave as it grows." },
+      { number: "03", title: "Maintainability over temporary convenience.", body: "Software lives far longer than the afternoon it was written in. Build it to be changed." },
+      { number: "04", title: "Useful software over unnecessary complexity.", body: "Every feature and abstraction must earn its place by solving a real problem." },
+    ],
+    contact: { email: "Email", github: "GitHub", linkedin: "LinkedIn" },
+  },
 
-export const heroContent = {
-  label: "Independent Developer · Software Builder",
-  headline: "Engineering ideas into enduring software.",
-  description:
-    "I'm Shayan Shakeri, a full-stack developer focused on building thoughtful digital products, scalable systems, and software that makes complex workflows simpler.",
-  meta: [
-    { key: "Focus", value: "Mobile · Web · Backend" },
-    { key: "Practice", value: "Independent" },
-  ],
+  fa: {
+    ui: {
+      skip: "رفتن به محتوا",
+      primaryNav: "منوی اصلی",
+      mobileNav: "منوی موبایل",
+      footerNav: "منوی پایین صفحه",
+      langSwitch: "تغییر زبان",
+      openMenu: "باز کردن منو",
+      closeMenu: "بستن منو",
+      explore: "مشاهده کارها",
+      contactButton: "تماس",
+      outside: "خارج از توسعه نرم‌افزار",
+      sectionAbout: "01 · درباره من",
+      sectionExpertise: "02 · تخصص‌ها",
+      sectionProjects: "03 · پروژه‌های منتخب",
+      sectionPhilosophy: "04 · فلسفه",
+      sectionContact: "05 · تماس",
+      expertiseTitle: "ابزارهای کار.",
+      expertiseNote: "فناوری‌های فهرست‌شده، حوزه‌هایی هستند که در آن‌ها کار می‌کنم. عمق تجربه در هر حوزه متفاوت است.",
+      projectsTitle: "کارهای منتخب.",
+      viewProject: "مشاهده پروژه",
+      philosophyHidden: "فلسفه توسعه",
+      contactTitle: "بیایید چیزی ارزشمند بسازیم.",
+      placeholderTitle: "این لینک را در config/site-config.js وارد کنید",
+      backToTop: "بازگشت به بالا",
+    },
+    nav: [
+      { id: "about", label: "درباره من" },
+      { id: "expertise", label: "تخصص‌ها" },
+      { id: "projects", label: "پروژه‌ها" },
+      { id: "philosophy", label: "فلسفه" },
+      { id: "contact", label: "تماس" },
+    ],
+    hero: {
+      brandName: "شایان شاکری",
+      label: "توسعه‌دهنده مستقل · سازنده نرم‌افزار",
+      headline: "ایده‌ها را به نرم‌افزاری ماندگار تبدیل می‌کنم.",
+      description:
+          "من شایان شاکری هستم، توسعه‌دهنده فول‌استک با تمرکز بر ساخت محصولات دیجیتال سنجیده، سیستم‌های مقیاس‌پذیر و نرم‌افزارهایی که فرایندهای پیچیده را ساده‌تر می‌کنند.",
+      meta: [
+        { key: "تمرکز", value: "موبایل · وب · بک‌اند" },
+        { key: "نوع فعالیت", value: "مستقل" },
+      ],
+    },
+    about: {
+      title: "فراتر از کد.",
+      paragraphs: [
+        "نرم‌افزار خوب پیش از نوشتن اولین خط کد شروع می‌شود. بخش بزرگی از وقتم را صرف شکل دادن به مسئله می‌کنم، چون بهترین پیاده‌سازی یک ایده اشتباه، همچنان محصول اشتباهی است.",
+        "رویکرد من ترکیب تفکر محصولی با انضباط مهندسی است. سیستم‌ها را با مرزهای روشن طراحی می‌کنم، معماری را تا جایی که مسئله اجازه می‌دهد ساده نگه می‌دارم و کدی را ترجیح می‌دهم که نفر بعدی بتواند با اطمینان آن را بخواند و تغییر دهد.",
+        "کنجکاو می‌مانم. هر پروژه چیزی درباره مصالحه‌ها، کاربران و هزینه پنهان پیچیدگی به من یاد می‌دهد و این درس‌ها را به پروژه بعدی می‌آورم.",
+      ],
+      highlights: [
+        "تفکر محصولی",
+        "انضباط مهندسی",
+        "طراحی سیستم",
+        "معماری تمیز",
+        "قابلیت نگهداری",
+        "کنجکاوی و یادگیری مداوم",
+      ],
+      interests: ["هوافضا", "آشپزی", "تنیس", "ویولن", "شطرنج", "روان‌شناسی", "مطالعه"],
+    },
+    expertise: [
+      { number: "I", title: "توسعه نرم‌افزار کاربردی", items: ["Kotlin", "Kotlin Multiplatform", "Jetpack Compose", "Compose Multiplatform", "برنامه‌های موبایل و دسکتاپ"] },
+      { number: "II", title: "مهندسی بک‌اند", items: ["Ktor", "Spring Boot", "Go", "REST APIs", "احراز هویت", "پردازش پس‌زمینه"] },
+      { number: "III", title: "داده و زیرساخت", items: ["PostgreSQL", "SQL", "معماری پایگاه داده", "Linux", "Docker", "Git"] },
+      { number: "IV", title: "توسعه وب", items: ["HTML", "CSS", "JavaScript", "رابط‌های واکنش‌گرا"] },
+    ],
+    projects: [
+      {
+        number: "01",
+        name: "Arvand",
+        category: "نرم‌افزار سازمانی چندسکویی",
+        description: "یک برنامه کسب‌وکار چندسکویی که حول فرایندهای ساختارمند، منطق مشترک برنامه و یک بک‌اند سرویس‌محور طراحی شده است.",
+        technologies: ["Kotlin", "Compose Multiplatform", "Ktor", "PostgreSQL"],
+        link: null,
+      },
+      {
+        number: "02",
+        name: "MediaFlow",
+        category: "SaaS / مینی‌اپ تلگرام",
+        description: "محصول SaaS مبتنی بر اشتراک برای جریان کاری رسانه، با تجربه کاربری سبک و پردازش بک‌اند مبتنی بر صف.",
+        technologies: ["Ktor", "Go", "PostgreSQL", "Background Workers"],
+        link: null,
+      },
+      {
+        number: "03",
+        name: "Enterprise Resource Planning",
+        category: "ERP / نرم‌افزار کسب‌وکار",
+        description: "نرم‌افزار کسب‌وکار با تمرکز بر پیام‌رسانی، اطلاعیه‌ها، فرایندهای صورتحساب، دسترسی‌ها و داده‌های ساختارمند سازمانی.",
+        technologies: ["Spring Boot", "PostgreSQL", "Kotlin", "SQL"],
+        link: null,
+      },
+    ],
+    philosophyQuote:
+        "از تبدیل ایده‌های پیچیده به نرم‌افزاری منظم، قابل اعتماد و مفید لذت می‌برم. تمرکز من فقط نوشتن کد نیست، بلکه طراحی سیستم‌ها و محصولاتی است که مسائل واقعی را حل کنند.",
+    principles: [
+      { number: "01", title: "شفافیت بر زیرکی.", body: "کد باید خودش را توضیح دهد. راه‌حل هوشمندانه‌ای که فقط نویسنده‌اش آن را می‌فهمد، یک ریسک است." },
+      { number: "02", title: "سیستم بر میان‌بر.", body: "میان‌بر در ابتدا سریع به نظر می‌رسد، تا وقتی که تکثیر شود. من برای رفتار سیستم با رشد آن طراحی می‌کنم." },
+      { number: "03", title: "قابلیت نگهداری بر سهولت موقت.", body: "نرم‌افزار بسیار بیشتر از ساعتی که نوشته شده عمر می‌کند. آن را طوری بسازید که بشود تغییرش داد." },
+      { number: "04", title: "نرم‌افزار مفید بر پیچیدگی غیرضروری.", body: "هر امکان و هر انتزاع باید با حل یک مسئله واقعی جای خود را به دست آورد." },
+    ],
+    contact: { email: "ایمیل", github: "GitHub", linkedin: "LinkedIn" },
+  },
 };
-
-export const aboutContent = {
-  title: "Beyond the code.",
-  paragraphs: [
-    "Good software begins before the first line of code. I spend as much time shaping the problem as I do writing the solution, because the cleanest implementation of the wrong idea is still the wrong product.",
-    "My approach combines product thinking with engineering discipline. I design systems with clear boundaries, keep architecture as simple as the problem allows, and favor code that the next person can read and change with confidence.",
-    "I stay curious. Each project teaches me something about trade-offs, about users, and about the quiet cost of complexity, and I bring those lessons to the next one.",
-  ],
-  highlights: [
-    "Product thinking",
-    "Engineering discipline",
-    "System design",
-    "Clean architecture",
-    "Maintainability",
-    "Curiosity and continuous learning",
-  ],
-  interests: ["Aerospace", "Cooking", "Tennis", "Violin", "Chess", "Psychology", "Reading"],
-};
-
-export const expertise = [
-  {
-    number: "I",
-    title: "Application Development",
-    items: ["Kotlin", "Kotlin Multiplatform", "Jetpack Compose", "Compose Multiplatform", "Mobile and desktop applications"],
-  },
-  {
-    number: "II",
-    title: "Backend Engineering",
-    items: ["Ktor", "Spring Boot", "Go", "REST APIs", "Authentication", "Background processing"],
-  },
-  {
-    number: "III",
-    title: "Data & Infrastructure",
-    items: ["PostgreSQL", "SQL", "Database architecture", "Linux", "Docker", "Git"],
-  },
-  {
-    number: "IV",
-    title: "Web Development",
-    items: ["HTML", "CSS", "JavaScript", "Responsive interfaces"],
-  },
-];
-
-/** `link` stays null until a real external URL exists. */
-export const projects = [
-  {
-    number: "01",
-    name: "Arvand",
-    category: "Cross-platform Enterprise Software",
-    description:
-      "A multi-platform business application designed around structured workflows, shared application logic, and a service-oriented backend.",
-    technologies: ["Kotlin", "Compose Multiplatform", "Ktor", "PostgreSQL"],
-    link: null,
-  },
-  {
-    number: "02",
-    name: "MediaFlow",
-    category: "SaaS / Telegram Mini App",
-    description:
-      "A subscription-oriented media workflow product with a lightweight client experience and queue-based backend processing.",
-    technologies: ["Ktor", "Go", "PostgreSQL", "Background Workers"],
-    link: null,
-  },
-  {
-    number: "03",
-    name: "Enterprise Resource Planning",
-    category: "ERP / Business Software",
-    description:
-      "Business software focused on messaging, announcements, billing workflows, permissions, and structured organizational data.",
-    technologies: ["Spring Boot", "PostgreSQL", "Kotlin", "SQL"],
-    link: null,
-  },
-];
-
-export const principles = [
-  { number: "01", title: "Clarity over cleverness.", body: "Code should explain itself. A clever solution that only its author understands is a liability." },
-  { number: "02", title: "Systems over shortcuts.", body: "Shortcuts feel fast until they multiply. I design for how a system will behave as it grows." },
-  { number: "03", title: "Maintainability over temporary convenience.", body: "Software lives far longer than the afternoon it was written in. Build it to be changed." },
-  { number: "04", title: "Useful software over unnecessary complexity.", body: "Every feature and abstraction must earn its place by solving a real problem." },
-];
-
-export const navItems = [
-  { id: "about", label: "About" },
-  { id: "expertise", label: "Expertise" },
-  { id: "projects", label: "Projects" },
-  { id: "philosophy", label: "Philosophy" },
-  { id: "contact", label: "Contact" },
-];

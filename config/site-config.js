@@ -1,7 +1,4 @@
-/**
- * Central site configuration. Edit personal information here only.
- * Contact values marked TODO are shown as disabled until replaced.
- */
+
 export const siteConfig = {
   name: "Shayan Shakeri",
   monogram: "SS",
