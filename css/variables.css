@@ -1,0 +1,35 @@
+/*
+ * Palette: 68212C (oxblood), 877095 (muted mauve), D3D3E6 (pale lavender).
+ * Dark neutrals are derived from the same hue so the palette stays cohesive.
+ */
+:root {
+  --color-bg: #120c13;
+  --color-bg-alt: #1a1219;
+  --color-surface: #241a26;
+  --color-surface-elevated: #2f2232;
+
+  --color-accent: #68212c;
+  --color-highlight: #877095;
+  --color-highlight-light: #d3d3e6;
+
+  --color-text: #f3f1f7;
+  --color-text-muted: #b4aebd;
+
+  --color-border: #3a2d3e;
+
+  --font-display: "Cormorant Garamond", "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-body: "Inter", "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "DM Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 4rem;
+  --space-xl: 7rem;
+  --container-max: 1240px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --header-height: 4.5rem;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-base: 500ms;
+}
