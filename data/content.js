@@ -105,7 +105,7 @@ export const content = {
       { number: "03", title: "Maintainability over temporary convenience.", body: "Software lives far longer than the afternoon it was written in. Build it to be changed." },
       { number: "04", title: "Useful software over unnecessary complexity.", body: "Every feature and abstraction must earn its place by solving a real problem." },
     ],
-    contact: { email: "Email", github: "GitHub", linkedin: "LinkedIn" },
+    contact: { email: "Email", github: "GitHub"},
   },
 
   fa: {

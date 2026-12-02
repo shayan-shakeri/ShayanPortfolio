@@ -6,7 +6,6 @@ export const siteConfig = {
   copyrightHolder: "Shayan Shakeri",
   copyrightStartYear: null,
 
-  email: "TODO@example.com",
-  github: "TODO-github-url",
-  linkedin: "TODO-linkedin-url",
+  email: "shakeri.developer@gmail.com",
+  github: "https://github.com/shayan-shakeri",
 };
